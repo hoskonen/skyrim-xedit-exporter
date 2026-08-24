@@ -65,41 +65,6 @@ begin
     Result := s;
 end;
 
-function JsonStringArrayFromCommaText(const s: String): String;
-var
-  remaining, item: String;
-  commaPos, itemCount: Integer;
-begin
-  Result := '[';
-  remaining := Trim(s);
-  itemCount := 0;
-
-  if (remaining = '') or (remaining = 'None') then begin
-    Result := Result + ']';
-    Exit;
-  end;
-
-  while remaining <> '' do begin
-    commaPos := Pos(',', remaining);
-    if commaPos > 0 then begin
-      item := Trim(Copy(remaining, 1, commaPos - 1));
-      remaining := Trim(Copy(remaining, commaPos + 1, Length(remaining)));
-    end else begin
-      item := Trim(remaining);
-      remaining := '';
-    end;
-
-    if item <> '' then begin
-      if itemCount > 0 then
-        Result := Result + ',';
-      Result := Result + JsonString(item);
-      Inc(itemCount);
-    end;
-  end;
-
-  Result := Result + ']';
-end;
-
 function SanitizeFileName(const s: String): String;
 var
   i: Integer;
@@ -274,6 +239,14 @@ begin
   Result := Result + ']';
 end;
 
+function LeveledListFlagsRawJson(const listRecord: IInterface): String;
+var
+  flagsRaw: Integer;
+begin
+  flagsRaw := GetElementNativeValues(listRecord, 'LVLF');
+  Result := IntToStr(flagsRaw);
+end;
+
 procedure ExportLeveledList(const listRecord: IInterface);
 var
   key, pluginName, recordJson: String;
@@ -296,7 +269,8 @@ begin
     '"editorId":' + JsonStringOrNull(EditorID(listRecord)) + ',' +
     '"name":' + JsonStringOrNull(GetElementEditValues(listRecord, 'FULL')) + ',' +
     '"chanceNone":' + JsonNumberOrNull(GetElementEditValues(listRecord, 'LVLD')) + ',' +
-    '"flags":' + JsonStringArrayFromCommaText(GetElementEditValues(listRecord, 'LVLF')) + ',' +
+    '"flagsRaw":' + LeveledListFlagsRawJson(listRecord) + ',' +
+    '"flags":[],' +
     '"entries":' + LeveledListEntriesJson(listRecord) +
     '}';
 
