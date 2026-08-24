@@ -1,0 +1,455 @@
+{
+  "plugin":"Open World Loot.esp",
+  "scope":"OWL_Weapon_* LVLI records",
+  "pools":[
+  {"plugin":"Open World Loot.esp","localFormId":"A22","signature":"LVLI","editorId":"OWL_Weapon_Dawnguard_MissileCrossbow","name":null,"chanceNone":0,"flagsRaw":4,"normalizedMaterial":"Dawnguard","normalizedType":"MissileCrossbow","entries":[    {"level":1,"count":20,"reference":{"plugin":"Open World Loot.esp","localFormId":"A20","signature":"LVLI","editorId":"OWL_Weapon_Dawnguard_Bolt","name":null}},    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"A21","signature":"LVLI","editorId":"OWL_Weapon_Dawnguard_Crossbow","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"A21","signature":"LVLI","editorId":"OWL_Weapon_Dawnguard_Crossbow","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Dawnguard","normalizedType":"Crossbow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dawnguard.esm","localFormId":"801","signature":"WEAP","editorId":"DLC1CrossBow","name":"Crossbow"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"A20","signature":"LVLI","editorId":"OWL_Weapon_Dawnguard_Bolt","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Dawnguard","normalizedType":"Bolt","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dawnguard.esm","localFormId":"BB3","signature":"AMMO","editorId":"DLC1BoltSteel","name":"Steel Bolt"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"A1F","signature":"LVLI","editorId":"OWL_Weapon_Stormcloaks_RangeAll","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Stormcloaks","normalizedType":"RangeAll","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"9E1","signature":"LVLI","editorId":"OWL_Weapon_Stormcloaks_MissileBow","name":null}},    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"9E1","signature":"LVLI","editorId":"OWL_Weapon_Stormcloaks_MissileBow","name":null}},    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"9E1","signature":"LVLI","editorId":"OWL_Weapon_Stormcloaks_MissileBow","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"A1E","signature":"LVLI","editorId":"OWL_Weapon_DraugrNordHero_RangeAll","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"DraugrNordHero","normalizedType":"RangeAll","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"9E2","signature":"LVLI","editorId":"OWL_Weapon_DraugrNordHero_MissileBow","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"A1D","signature":"LVLI","editorId":"OWL_Weapon_Dragonbone_RangeAll","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Dragonbone","normalizedType":"RangeAll","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"9DF","signature":"LVLI","editorId":"OWL_Weapon_Dragonbone_MissileBow","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"A1C","signature":"LVLI","editorId":"OWL_Weapon_Stalhrim_RangeAll","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Stalhrim","normalizedType":"RangeAll","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"9DE","signature":"LVLI","editorId":"OWL_Weapon_Stalhrim_MissileBow","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"A1B","signature":"LVLI","editorId":"OWL_Weapon_Nordic_RangeAll","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Nordic","normalizedType":"RangeAll","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"9DD","signature":"LVLI","editorId":"OWL_Weapon_Nordic_MissileBow","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"A1A","signature":"LVLI","editorId":"OWL_Weapon_Steel_RangeAll","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Steel","normalizedType":"RangeAll","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"9DC","signature":"LVLI","editorId":"OWL_Weapon_Steel_MissileBow","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"A19","signature":"LVLI","editorId":"OWL_Weapon_Orcish_RangeAll","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Orcish","normalizedType":"RangeAll","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"9DB","signature":"LVLI","editorId":"OWL_Weapon_Orcish_MissileBow","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"A18","signature":"LVLI","editorId":"OWL_Weapon_Iron_RangeAll","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Iron","normalizedType":"RangeAll","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"9DA","signature":"LVLI","editorId":"OWL_Weapon_Iron_MissileBow","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"A17","signature":"LVLI","editorId":"OWL_Weapon_Glass_RangeAll","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Glass","normalizedType":"RangeAll","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"9D9","signature":"LVLI","editorId":"OWL_Weapon_Glass_MissileBow","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"A16","signature":"LVLI","editorId":"OWL_Weapon_Forsworn_RangeAll","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Forsworn","normalizedType":"RangeAll","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"9D8","signature":"LVLI","editorId":"OWL_Weapon_Forsworn_MissileBow","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"A15","signature":"LVLI","editorId":"OWL_Weapon_Falmer_RangeAll_Unused","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Falmer","normalizedType":"RangeAll_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"A14","signature":"LVLI","editorId":"OWL_Weapon_Elven_RangeAll","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Elven","normalizedType":"RangeAll","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"9D6","signature":"LVLI","editorId":"OWL_Weapon_Elven_MissileBow","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"A13","signature":"LVLI","editorId":"OWL_Weapon_Ebony_RangeAll","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Ebony","normalizedType":"RangeAll","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"9D5","signature":"LVLI","editorId":"OWL_Weapon_Ebony_MissileBow","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"A12","signature":"LVLI","editorId":"OWL_Weapon_Dwarven_RangeAll","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Dwarven","normalizedType":"RangeAll","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"9D4","signature":"LVLI","editorId":"OWL_Weapon_Dwarven_MissileBow","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"A11","signature":"LVLI","editorId":"OWL_Weapon_Draugr_RangeAll","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Draugr","normalizedType":"RangeAll","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"9D3","signature":"LVLI","editorId":"OWL_Weapon_Draugr_MissileBow","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"A10","signature":"LVLI","editorId":"OWL_Weapon_Daedric_RangeAll","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Daedric","normalizedType":"RangeAll","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"9D2","signature":"LVLI","editorId":"OWL_Weapon_Daedric_MissileBow","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"A0F","signature":"LVLI","editorId":"OWL_Weapon_DraugrNordHero_MissileCrossbow_Unused","name":null,"chanceNone":0,"flagsRaw":4,"normalizedMaterial":"DraugrNordHero","normalizedType":"MissileCrossbow_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"A0E","signature":"LVLI","editorId":"OWL_Weapon_Stormcloaks_MissileCrossbow_Unused","name":null,"chanceNone":0,"flagsRaw":4,"normalizedMaterial":"Stormcloaks","normalizedType":"MissileCrossbow_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"A0D","signature":"LVLI","editorId":"OWL_Weapon_Imperial_MissileCrossbow_Unused","name":null,"chanceNone":0,"flagsRaw":4,"normalizedMaterial":"Imperial","normalizedType":"MissileCrossbow_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"A0C","signature":"LVLI","editorId":"OWL_Weapon_Dragonbone_MissileCrossbow_Unused","name":null,"chanceNone":0,"flagsRaw":4,"normalizedMaterial":"Dragonbone","normalizedType":"MissileCrossbow_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"A0B","signature":"LVLI","editorId":"OWL_Weapon_Stalhrim_MissileCrossbow_Unused","name":null,"chanceNone":0,"flagsRaw":4,"normalizedMaterial":"Stalhrim","normalizedType":"MissileCrossbow_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"A0A","signature":"LVLI","editorId":"OWL_Weapon_Nordic_MissileCrossbow_Unused","name":null,"chanceNone":0,"flagsRaw":4,"normalizedMaterial":"Nordic","normalizedType":"MissileCrossbow_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"A09","signature":"LVLI","editorId":"OWL_Weapon_Steel_MissileCrossbow_Unused","name":null,"chanceNone":0,"flagsRaw":4,"normalizedMaterial":"Steel","normalizedType":"MissileCrossbow_Unused","entries":[    {"level":1,"count":20,"reference":{"plugin":"Open World Loot.esp","localFormId":"9ED","signature":"LVLI","editorId":"OWL_Weapon_Steel_Bolt_Unused","name":null}},    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"9FB","signature":"LVLI","editorId":"OWL_Weapon_Steel_Crossbow_Unused","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"A08","signature":"LVLI","editorId":"OWL_Weapon_Orcish_MissileCrossbow_Unused","name":null,"chanceNone":0,"flagsRaw":4,"normalizedMaterial":"Orcish","normalizedType":"MissileCrossbow_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"A07","signature":"LVLI","editorId":"OWL_Weapon_Iron_MissileCrossbow_Unused","name":null,"chanceNone":0,"flagsRaw":4,"normalizedMaterial":"Iron","normalizedType":"MissileCrossbow_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"A06","signature":"LVLI","editorId":"OWL_Weapon_Glass_MissileCrossbow_Unused","name":null,"chanceNone":0,"flagsRaw":4,"normalizedMaterial":"Glass","normalizedType":"MissileCrossbow_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"A05","signature":"LVLI","editorId":"OWL_Weapon_Forsworn_MissileCrossbow_Unused","name":null,"chanceNone":0,"flagsRaw":4,"normalizedMaterial":"Forsworn","normalizedType":"MissileCrossbow_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"A04","signature":"LVLI","editorId":"OWL_Weapon_Elven_MissileCrossbow_Unused","name":null,"chanceNone":0,"flagsRaw":4,"normalizedMaterial":"Elven","normalizedType":"MissileCrossbow_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"A03","signature":"LVLI","editorId":"OWL_Weapon_Ebony_MissileCrossbow_Unused","name":null,"chanceNone":0,"flagsRaw":4,"normalizedMaterial":"Ebony","normalizedType":"MissileCrossbow_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"A02","signature":"LVLI","editorId":"OWL_Weapon_Dwarven_MissileCrossbow_Unused","name":null,"chanceNone":0,"flagsRaw":4,"normalizedMaterial":"Dwarven","normalizedType":"MissileCrossbow_Unused","entries":[    {"level":1,"count":20,"reference":{"plugin":"Open World Loot.esp","localFormId":"9E5","signature":"LVLI","editorId":"OWL_Weapon_Dwarven_Bolt_Unused","name":null}},    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"9F4","signature":"LVLI","editorId":"OWL_Weapon_Dwarven_Crossbow_Unused","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"A01","signature":"LVLI","editorId":"OWL_Weapon_Draugr_MissileCrossbow_Unused","name":null,"chanceNone":0,"flagsRaw":4,"normalizedMaterial":"Draugr","normalizedType":"MissileCrossbow_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"A00","signature":"LVLI","editorId":"OWL_Weapon_Daedric_MissileCrossbow_Unused","name":null,"chanceNone":0,"flagsRaw":4,"normalizedMaterial":"Daedric","normalizedType":"MissileCrossbow_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9FF","signature":"LVLI","editorId":"OWL_Weapon_DraugrNordHero_Crossbow_Unused","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"DraugrNordHero","normalizedType":"Crossbow_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9FE","signature":"LVLI","editorId":"OWL_Weapon_Dragonbone_Crossbow_Unused","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Dragonbone","normalizedType":"Crossbow_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9FD","signature":"LVLI","editorId":"OWL_Weapon_Stalhrim_Crossbow_Unused","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Stalhrim","normalizedType":"Crossbow_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9FC","signature":"LVLI","editorId":"OWL_Weapon_Nordic_Crossbow_Unused","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Nordic","normalizedType":"Crossbow_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9FB","signature":"LVLI","editorId":"OWL_Weapon_Steel_Crossbow_Unused","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Steel","normalizedType":"Crossbow_Unused","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dawnguard.esm","localFormId":"801","signature":"WEAP","editorId":"DLC1CrossBow","name":"Crossbow"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9FA","signature":"LVLI","editorId":"OWL_Weapon_Orcish_Crossbow_Unused","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Orcish","normalizedType":"Crossbow_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9F9","signature":"LVLI","editorId":"OWL_Weapon_Iron_Crossbow_Unused","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Iron","normalizedType":"Crossbow_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9F8","signature":"LVLI","editorId":"OWL_Weapon_Glass_Crossbow_Unused","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Glass","normalizedType":"Crossbow_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9F7","signature":"LVLI","editorId":"OWL_Weapon_Forsworn_Crossbow_Unused","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Forsworn","normalizedType":"Crossbow_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9F6","signature":"LVLI","editorId":"OWL_Weapon_Elven_Crossbow_Unused","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Elven","normalizedType":"Crossbow_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9F5","signature":"LVLI","editorId":"OWL_Weapon_Ebony_Crossbow_Unused","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Ebony","normalizedType":"Crossbow_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9F4","signature":"LVLI","editorId":"OWL_Weapon_Dwarven_Crossbow_Unused","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Dwarven","normalizedType":"Crossbow_Unused","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dawnguard.esm","localFormId":"B647","signature":"WEAP","editorId":"DLC1DwarvenCrossBow","name":"Dwarven Crossbow"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9F3","signature":"LVLI","editorId":"OWL_Weapon_Draugr_Crossbow_Unused","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Draugr","normalizedType":"Crossbow_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9F2","signature":"LVLI","editorId":"OWL_Weapon_Daedric_Crossbow_Unused","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Daedric","normalizedType":"Crossbow_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9F1","signature":"LVLI","editorId":"OWL_Weapon_DraugrNordHero_Bolt_Unused","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"DraugrNordHero","normalizedType":"Bolt_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9F0","signature":"LVLI","editorId":"OWL_Weapon_Dragonbone_Bolt_Unused","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Dragonbone","normalizedType":"Bolt_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9EF","signature":"LVLI","editorId":"OWL_Weapon_Stalhrim_Bolt_Unused","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Stalhrim","normalizedType":"Bolt_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9EE","signature":"LVLI","editorId":"OWL_Weapon_Nordic_Bolt_Unused","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Nordic","normalizedType":"Bolt_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9ED","signature":"LVLI","editorId":"OWL_Weapon_Steel_Bolt_Unused","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Steel","normalizedType":"Bolt_Unused","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dawnguard.esm","localFormId":"BB3","signature":"AMMO","editorId":"DLC1BoltSteel","name":"Steel Bolt"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9EC","signature":"LVLI","editorId":"OWL_Weapon_Orcish_Bolt_Unused","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Orcish","normalizedType":"Bolt_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9EB","signature":"LVLI","editorId":"OWL_Weapon_Iron_Bolt_Unused","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Iron","normalizedType":"Bolt_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9EA","signature":"LVLI","editorId":"OWL_Weapon_Glass_Bolt_Unused","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Glass","normalizedType":"Bolt_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9E9","signature":"LVLI","editorId":"OWL_Weapon_Forsworn_Bolt_Unused","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Forsworn","normalizedType":"Bolt_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9E7","signature":"LVLI","editorId":"OWL_Weapon_Elven_Bolt_Unused","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Elven","normalizedType":"Bolt_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9E6","signature":"LVLI","editorId":"OWL_Weapon_Ebony_Bolt_Unused","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Ebony","normalizedType":"Bolt_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9E5","signature":"LVLI","editorId":"OWL_Weapon_Dwarven_Bolt_Unused","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Dwarven","normalizedType":"Bolt_Unused","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dawnguard.esm","localFormId":"D099","signature":"AMMO","editorId":"DLC1BoltDwarven","name":"Dwarven Bolt"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9E4","signature":"LVLI","editorId":"OWL_Weapon_Draugr_Bolt_Unused","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Draugr","normalizedType":"Bolt_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9E3","signature":"LVLI","editorId":"OWL_Weapon_Daedric_Bolt_Unused","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Daedric","normalizedType":"Bolt_Unused","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9E2","signature":"LVLI","editorId":"OWL_Weapon_DraugrNordHero_MissileBow","name":null,"chanceNone":0,"flagsRaw":4,"normalizedMaterial":"DraugrNordHero","normalizedType":"MissileBow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"8C7","signature":"LVLI","editorId":"OWL_Weapon_DraugrNordHero_Bow","name":null}},    {"level":1,"count":20,"reference":{"plugin":"Open World Loot.esp","localFormId":"9D1","signature":"LVLI","editorId":"OWL_Weapon_DraugrNordHero_Arrow","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9E1","signature":"LVLI","editorId":"OWL_Weapon_Stormcloaks_MissileBow","name":null,"chanceNone":0,"flagsRaw":4,"normalizedMaterial":"Stormcloaks","normalizedType":"MissileBow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"80A","signature":"LVLI","editorId":"OWL_Weapon_Iron_Bow","name":null}},    {"level":1,"count":20,"reference":{"plugin":"Open World Loot.esp","localFormId":"9BB","signature":"LVLI","editorId":"OWL_Weapon_Iron_Arrow","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9E0","signature":"LVLI","editorId":"OWL_Weapon_Imperial_MissileBow","name":null,"chanceNone":0,"flagsRaw":4,"normalizedMaterial":"Imperial","normalizedType":"MissileBow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"824","signature":"LVLI","editorId":"OWL_Weapon_Steel_Bow","name":null}},    {"level":1,"count":20,"reference":{"plugin":"Open World Loot.esp","localFormId":"9BD","signature":"LVLI","editorId":"OWL_Weapon_Steel_Arrow","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9DF","signature":"LVLI","editorId":"OWL_Weapon_Dragonbone_MissileBow","name":null,"chanceNone":0,"flagsRaw":4,"normalizedMaterial":"Dragonbone","normalizedType":"MissileBow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"85C","signature":"LVLI","editorId":"OWL_Weapon_Dragonbone_Bow","name":null}},    {"level":1,"count":20,"reference":{"plugin":"Open World Loot.esp","localFormId":"9C0","signature":"LVLI","editorId":"OWL_Weapon_Dragonbone_Arrow","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9DE","signature":"LVLI","editorId":"OWL_Weapon_Stalhrim_MissileBow","name":null,"chanceNone":0,"flagsRaw":4,"normalizedMaterial":"Stalhrim","normalizedType":"MissileBow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"86C","signature":"LVLI","editorId":"OWL_Weapon_Stalhrim_Bow","name":null}},    {"level":1,"count":20,"reference":{"plugin":"Open World Loot.esp","localFormId":"9BF","signature":"LVLI","editorId":"OWL_Weapon_Stalhrim_Arrow","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9DD","signature":"LVLI","editorId":"OWL_Weapon_Nordic_MissileBow","name":null,"chanceNone":0,"flagsRaw":4,"normalizedMaterial":"Nordic","normalizedType":"MissileBow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"864","signature":"LVLI","editorId":"OWL_Weapon_Nordic_Bow","name":null}},    {"level":1,"count":20,"reference":{"plugin":"Open World Loot.esp","localFormId":"9BE","signature":"LVLI","editorId":"OWL_Weapon_Nordic_Arrow","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9DC","signature":"LVLI","editorId":"OWL_Weapon_Steel_MissileBow","name":null,"chanceNone":0,"flagsRaw":4,"normalizedMaterial":"Steel","normalizedType":"MissileBow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"824","signature":"LVLI","editorId":"OWL_Weapon_Steel_Bow","name":null}},    {"level":1,"count":20,"reference":{"plugin":"Open World Loot.esp","localFormId":"9BD","signature":"LVLI","editorId":"OWL_Weapon_Steel_Arrow","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9DB","signature":"LVLI","editorId":"OWL_Weapon_Orcish_MissileBow","name":null,"chanceNone":0,"flagsRaw":4,"normalizedMaterial":"Orcish","normalizedType":"MissileBow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"83C","signature":"LVLI","editorId":"OWL_Weapon_Orcish_Bow","name":null}},    {"level":1,"count":20,"reference":{"plugin":"Open World Loot.esp","localFormId":"9BC","signature":"LVLI","editorId":"OWL_Weapon_Orcish_Arrow","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9DA","signature":"LVLI","editorId":"OWL_Weapon_Iron_MissileBow","name":null,"chanceNone":0,"flagsRaw":4,"normalizedMaterial":"Iron","normalizedType":"MissileBow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"80A","signature":"LVLI","editorId":"OWL_Weapon_Iron_Bow","name":null}},    {"level":1,"count":20,"reference":{"plugin":"Open World Loot.esp","localFormId":"9BB","signature":"LVLI","editorId":"OWL_Weapon_Iron_Arrow","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9D9","signature":"LVLI","editorId":"OWL_Weapon_Glass_MissileBow","name":null,"chanceNone":0,"flagsRaw":4,"normalizedMaterial":"Glass","normalizedType":"MissileBow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"844","signature":"LVLI","editorId":"OWL_Weapon_Glass_Bow","name":null}},    {"level":1,"count":20,"reference":{"plugin":"Open World Loot.esp","localFormId":"9BA","signature":"LVLI","editorId":"OWL_Weapon_Glass_Arrow","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9D8","signature":"LVLI","editorId":"OWL_Weapon_Forsworn_MissileBow","name":null,"chanceNone":0,"flagsRaw":4,"normalizedMaterial":"Forsworn","normalizedType":"MissileBow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"8CC","signature":"LVLI","editorId":"OWL_Weapon_Forsworn_Bow","name":null}},    {"level":1,"count":20,"reference":{"plugin":"Open World Loot.esp","localFormId":"9B9","signature":"LVLI","editorId":"OWL_Weapon_Forsworn_Arrow","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9D6","signature":"LVLI","editorId":"OWL_Weapon_Elven_MissileBow","name":null,"chanceNone":0,"flagsRaw":4,"normalizedMaterial":"Elven","normalizedType":"MissileBow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"834","signature":"LVLI","editorId":"OWL_Weapon_Elven_Bow","name":null}},    {"level":1,"count":20,"reference":{"plugin":"Open World Loot.esp","localFormId":"9B7","signature":"LVLI","editorId":"OWL_Weapon_Elven_Arrow","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9D5","signature":"LVLI","editorId":"OWL_Weapon_Ebony_MissileBow","name":null,"chanceNone":0,"flagsRaw":4,"normalizedMaterial":"Ebony","normalizedType":"MissileBow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"84C","signature":"LVLI","editorId":"OWL_Weapon_Ebony_Bow","name":null}},    {"level":1,"count":20,"reference":{"plugin":"Open World Loot.esp","localFormId":"9B6","signature":"LVLI","editorId":"OWL_Weapon_Ebony_Arrow","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9D4","signature":"LVLI","editorId":"OWL_Weapon_Dwarven_MissileBow","name":null,"chanceNone":0,"flagsRaw":4,"normalizedMaterial":"Dwarven","normalizedType":"MissileBow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"82C","signature":"LVLI","editorId":"OWL_Weapon_Dwarven_Bow","name":null}},    {"level":1,"count":20,"reference":{"plugin":"Open World Loot.esp","localFormId":"9B5","signature":"LVLI","editorId":"OWL_Weapon_Dwarven_Arrow","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9D3","signature":"LVLI","editorId":"OWL_Weapon_Draugr_MissileBow","name":null,"chanceNone":0,"flagsRaw":4,"normalizedMaterial":"Draugr","normalizedType":"MissileBow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"8C4","signature":"LVLI","editorId":"OWL_Weapon_Draugr_Bow","name":null}},    {"level":1,"count":20,"reference":{"plugin":"Open World Loot.esp","localFormId":"9B4","signature":"LVLI","editorId":"OWL_Weapon_Draugr_Arrow","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9D2","signature":"LVLI","editorId":"OWL_Weapon_Daedric_MissileBow","name":null,"chanceNone":0,"flagsRaw":4,"normalizedMaterial":"Daedric","normalizedType":"MissileBow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"854","signature":"LVLI","editorId":"OWL_Weapon_Daedric_Bow","name":null}},    {"level":1,"count":20,"reference":{"plugin":"Open World Loot.esp","localFormId":"9B3","signature":"LVLI","editorId":"OWL_Weapon_Daedric_Arrow","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9D1","signature":"LVLI","editorId":"OWL_Weapon_DraugrNordHero_Arrow","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"DraugrNordHero","normalizedType":"Arrow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"EAFDF","signature":"AMMO","editorId":"NordHeroArrow","name":"Nord Hero Arrow"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9C0","signature":"LVLI","editorId":"OWL_Weapon_Dragonbone_Arrow","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Dragonbone","normalizedType":"Arrow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dawnguard.esm","localFormId":"176F4","signature":"AMMO","editorId":"DLC1DragonboneArrow","name":"Dragonbone Arrow"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9BF","signature":"LVLI","editorId":"OWL_Weapon_Stalhrim_Arrow","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Stalhrim","normalizedType":"Arrow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dragonborn.esm","localFormId":"26239","signature":"AMMO","editorId":"DLC2StalhrimArrow","name":"Stalhrim Arrow"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9BE","signature":"LVLI","editorId":"OWL_Weapon_Nordic_Arrow","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Nordic","normalizedType":"Arrow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dragonborn.esm","localFormId":"2623B","signature":"AMMO","editorId":"DLC2NordicArrow","name":"Nordic Arrow"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9BD","signature":"LVLI","editorId":"OWL_Weapon_Steel_Arrow","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Steel","normalizedType":"Arrow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dawnguard.esm","localFormId":"1397F","signature":"AMMO","editorId":"SteelArrow","name":"Steel Arrow"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9BC","signature":"LVLI","editorId":"OWL_Weapon_Orcish_Arrow","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Orcish","normalizedType":"Arrow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dawnguard.esm","localFormId":"139BB","signature":"AMMO","editorId":"OrcishArrow","name":"Orcish Arrow"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9BB","signature":"LVLI","editorId":"OWL_Weapon_Iron_Arrow","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Iron","normalizedType":"Arrow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dawnguard.esm","localFormId":"1397D","signature":"AMMO","editorId":"IronArrow","name":"Iron Arrow"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9BA","signature":"LVLI","editorId":"OWL_Weapon_Glass_Arrow","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Glass","normalizedType":"Arrow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dawnguard.esm","localFormId":"139BE","signature":"AMMO","editorId":"GlassArrow","name":"Glass Arrow"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9B9","signature":"LVLI","editorId":"OWL_Weapon_Forsworn_Arrow","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Forsworn","normalizedType":"Arrow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"CEE9E","signature":"AMMO","editorId":"ForswornArrow","name":"Forsworn Arrow"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9B8","signature":"LVLI","editorId":"OWL_Weapon_Falmer_Arrow","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Falmer","normalizedType":"Arrow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"38341","signature":"AMMO","editorId":"FalmerArrow","name":"Falmer Arrow"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9B7","signature":"LVLI","editorId":"OWL_Weapon_Elven_Arrow","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Elven","normalizedType":"Arrow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dawnguard.esm","localFormId":"139BD","signature":"AMMO","editorId":"ElvenArrow","name":"Elven Arrow"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9B6","signature":"LVLI","editorId":"OWL_Weapon_Ebony_Arrow","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Ebony","normalizedType":"Arrow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dawnguard.esm","localFormId":"139BF","signature":"AMMO","editorId":"EbonyArrow","name":"Ebony Arrow"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9B5","signature":"LVLI","editorId":"OWL_Weapon_Dwarven_Arrow","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Dwarven","normalizedType":"Arrow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dawnguard.esm","localFormId":"139BC","signature":"AMMO","editorId":"DwarvenArrow","name":"Dwarven Arrow"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9B4","signature":"LVLI","editorId":"OWL_Weapon_Draugr_Arrow","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Draugr","normalizedType":"Arrow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"34182","signature":"AMMO","editorId":"DraugrArrow","name":"Ancient Nord Arrow"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"9B3","signature":"LVLI","editorId":"OWL_Weapon_Daedric_Arrow","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Daedric","normalizedType":"Arrow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dawnguard.esm","localFormId":"139C0","signature":"AMMO","editorId":"DaedricArrow","name":"Daedric Arrow"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"99A","signature":"LVLI","editorId":"OWL_Weapon_KhajiitMerchant_Rare","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"KhajiitMerchant","normalizedType":"Rare","entries":[    {"level":5,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"8F4","signature":"LVLI","editorId":"OWL_Weapon_Pirate_Cutlass","name":null}},    {"level":10,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"8FB","signature":"LVLI","editorId":"OWL_Weapon_Silver_All","name":null}},    {"level":15,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"8F2","signature":"LVLI","editorId":"OWL_Weapon_Alikr_All","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"999","signature":"LVLI","editorId":"OWL_Weapon_Alikr_Dagger","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Alikr","normalizedType":"Dagger","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"1397E","signature":"WEAP","editorId":"IronDagger","name":"Iron Dagger"}},    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"13986","signature":"WEAP","editorId":"SteelDagger","name":"Steel Dagger"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"994","signature":"LVLI","editorId":"OWL_Weapon_ThalmorGlass_Bow","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"ThalmorGlass","normalizedType":"Bow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139A5","signature":"WEAP","editorId":"GlassBow","name":"Glass Bow"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"993","signature":"LVLI","editorId":"OWL_Weapon_ThalmorGlass_Warhammer","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"ThalmorGlass","normalizedType":"Warhammer","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139AA","signature":"WEAP","editorId":"GlassWarhammer","name":"Glass Warhammer"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"992","signature":"LVLI","editorId":"OWL_Weapon_ThalmorGlass_BattleAxe","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"ThalmorGlass","normalizedType":"BattleAxe","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139A4","signature":"WEAP","editorId":"GlassBattleaxe","name":"Glass Battleaxe"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"991","signature":"LVLI","editorId":"OWL_Weapon_ThalmorGlass_GreatSword","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"ThalmorGlass","normalizedType":"GreatSword","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139A7","signature":"WEAP","editorId":"GlassGreatsword","name":"Glass Greatsword"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"990","signature":"LVLI","editorId":"OWL_Weapon_ThalmorGlass_Mace","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"ThalmorGlass","normalizedType":"Mace","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139A8","signature":"WEAP","editorId":"GlassMace","name":"Glass Mace"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"98F","signature":"LVLI","editorId":"OWL_Weapon_ThalmorGlass_WarAxe","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"ThalmorGlass","normalizedType":"WarAxe","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139A3","signature":"WEAP","editorId":"GlassWarAxe","name":"Glass War Axe"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"98E","signature":"LVLI","editorId":"OWL_Weapon_ThalmorGlass_Sword","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"ThalmorGlass","normalizedType":"Sword","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139A9","signature":"WEAP","editorId":"GlassSword","name":"Glass Sword"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"98D","signature":"LVLI","editorId":"OWL_Weapon_ThalmorGlass_Dagger","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"ThalmorGlass","normalizedType":"Dagger","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139A6","signature":"WEAP","editorId":"GlassDagger","name":"Glass Dagger"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"98C","signature":"LVLI","editorId":"OWL_Weapon_ThalmorElven_Bow","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"ThalmorElven","normalizedType":"Bow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"1399D","signature":"WEAP","editorId":"ElvenBow","name":"Elven Bow"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"98B","signature":"LVLI","editorId":"OWL_Weapon_ThalmorElven_Warhammer","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"ThalmorElven","normalizedType":"Warhammer","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139A2","signature":"WEAP","editorId":"ElvenWarhammer","name":"Elven Warhammer"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"98A","signature":"LVLI","editorId":"OWL_Weapon_ThalmorElven_BattleAxe","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"ThalmorElven","normalizedType":"BattleAxe","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"1399C","signature":"WEAP","editorId":"ElvenBattleaxe","name":"Elven Battleaxe"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"989","signature":"LVLI","editorId":"OWL_Weapon_ThalmorElven_GreatSword","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"ThalmorElven","normalizedType":"GreatSword","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"1399F","signature":"WEAP","editorId":"ElvenGreatsword","name":"Elven Greatsword"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"988","signature":"LVLI","editorId":"OWL_Weapon_ThalmorElven_Mace","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"ThalmorElven","normalizedType":"Mace","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139A0","signature":"WEAP","editorId":"ElvenMace","name":"Elven Mace"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"987","signature":"LVLI","editorId":"OWL_Weapon_ThalmorElven_WarAxe","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"ThalmorElven","normalizedType":"WarAxe","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"1399B","signature":"WEAP","editorId":"ElvenWarAxe","name":"Elven War Axe"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"986","signature":"LVLI","editorId":"OWL_Weapon_ThalmorElven_Sword","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"ThalmorElven","normalizedType":"Sword","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139A1","signature":"WEAP","editorId":"ElvenSword","name":"Elven Sword"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"985","signature":"LVLI","editorId":"OWL_Weapon_ThalmorElven_Dagger","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"ThalmorElven","normalizedType":"Dagger","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"1399E","signature":"WEAP","editorId":"ElvenDagger","name":"Elven Dagger"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"8FF","signature":"LVLI","editorId":"OWL_Weapon_Imperial_RangeAll","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Imperial","normalizedType":"RangeAll","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"9E0","signature":"LVLI","editorId":"OWL_Weapon_Imperial_MissileBow","name":null}},    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"9E0","signature":"LVLI","editorId":"OWL_Weapon_Imperial_MissileBow","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"8FE","signature":"LVLI","editorId":"OWL_Weapon_Imperial_MeleeAll","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Imperial","normalizedType":"MeleeAll","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"8FC","signature":"LVLI","editorId":"OWL_Weapon_Imperial_1H","name":null}},    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"8FC","signature":"LVLI","editorId":"OWL_Weapon_Imperial_1H","name":null}},    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"8FC","signature":"LVLI","editorId":"OWL_Weapon_Imperial_1H","name":null}},    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"8FC","signature":"LVLI","editorId":"OWL_Weapon_Imperial_1H","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"8FD","signature":"LVLI","editorId":"OWL_Weapon_Imperial_2H","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Imperial","normalizedType":"2H","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"8FC","signature":"LVLI","editorId":"OWL_Weapon_Imperial_1H","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Imperial","normalizedType":"1H","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"135B8","signature":"WEAP","editorId":"Imperialsword","name":"Imperial Sword"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"8FB","signature":"LVLI","editorId":"OWL_Weapon_Silver_All","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Silver","normalizedType":"All","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"8F9","signature":"LVLI","editorId":"OWL_Weapon_Silver_1H","name":null}},    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"8FA","signature":"LVLI","editorId":"OWL_Weapon_Silver_2H","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"8FA","signature":"LVLI","editorId":"OWL_Weapon_Silver_2H","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Silver","normalizedType":"2H","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"10C6FB","signature":"WEAP","editorId":"SilverGreatsword","name":"Silver Greatsword"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"8F9","signature":"LVLI","editorId":"OWL_Weapon_Silver_1H","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Silver","normalizedType":"1H","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"10AA19","signature":"WEAP","editorId":"SilverSword","name":"Silver Sword"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"8F8","signature":"LVLI","editorId":"OWL_Weapon_Dawnguard_RangeAll","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Dawnguard","normalizedType":"RangeAll","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"A22","signature":"LVLI","editorId":"OWL_Weapon_Dawnguard_MissileCrossbow","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"8F7","signature":"LVLI","editorId":"OWL_Weapon_Dawnguard_MeleeAll","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Dawnguard","normalizedType":"MeleeAll","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"8F5","signature":"LVLI","editorId":"OWL_Weapon_Dawnguard_1H","name":null}},    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"8F5","signature":"LVLI","editorId":"OWL_Weapon_Dawnguard_1H","name":null}},    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"8F6","signature":"LVLI","editorId":"OWL_Weapon_Dawnguard_2H","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"8F6","signature":"LVLI","editorId":"OWL_Weapon_Dawnguard_2H","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Dawnguard","normalizedType":"2H","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dawnguard.esm","localFormId":"DD55","signature":"WEAP","editorId":"DLC1DawnguardHammer","name":"Dawnguard Warhammer"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"8F5","signature":"LVLI","editorId":"OWL_Weapon_Dawnguard_1H","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Dawnguard","normalizedType":"1H","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dawnguard.esm","localFormId":"D098","signature":"WEAP","editorId":"DLC1DawnguardAxe","name":"Dawnguard War Axe"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"8F4","signature":"LVLI","editorId":"OWL_Weapon_Pirate_Cutlass","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Pirate","normalizedType":"Cutlass","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"7A91A","signature":"WEAP","editorId":"Scimitar","name":"Scimitar"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"8F2","signature":"LVLI","editorId":"OWL_Weapon_Alikr_All","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Alikr","normalizedType":"All","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"8EE","signature":"LVLI","editorId":"OWL_Weapon_Alikr_1H","name":null}},    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"8EE","signature":"LVLI","editorId":"OWL_Weapon_Alikr_1H","name":null}},    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"8EE","signature":"LVLI","editorId":"OWL_Weapon_Alikr_1H","name":null}},    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"8EE","signature":"LVLI","editorId":"OWL_Weapon_Alikr_1H","name":null}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"8EF","signature":"LVLI","editorId":"OWL_Weapon_Alikr_2H","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Alikr","normalizedType":"2H","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"8EE","signature":"LVLI","editorId":"OWL_Weapon_Alikr_1H","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Alikr","normalizedType":"1H","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"7A91A","signature":"WEAP","editorId":"Scimitar","name":"Scimitar"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"8CC","signature":"LVLI","editorId":"OWL_Weapon_Forsworn_Bow","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Forsworn","normalizedType":"Bow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"CEE9B","signature":"WEAP","editorId":"ForswornBow","name":"Forsworn Bow"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"8CB","signature":"LVLI","editorId":"OWL_Weapon_Forsworn_2H","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Forsworn","normalizedType":"2H","entries":[]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"8CA","signature":"LVLI","editorId":"OWL_Weapon_Forsworn_1H","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Forsworn","normalizedType":"1H","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"CADE9","signature":"WEAP","editorId":"ForswornSword","name":"Forsworn Sword"}},    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"CC829","signature":"WEAP","editorId":"ForswornAxe","name":"Forsworn Axe"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"8C7","signature":"LVLI","editorId":"OWL_Weapon_DraugrNordHero_Bow","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"DraugrNordHero","normalizedType":"Bow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"68C57","signature":"WEAP","editorId":"NordHeroBow","name":"Nord Hero Bow"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"8C6","signature":"LVLI","editorId":"OWL_Weapon_DraugrNordHero_2H","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"DraugrNordHero","normalizedType":"2H","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"68C79","signature":"WEAP","editorId":"NordHeroBattleAxe","name":"Nord Hero Battle Axe"}},    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"A3115","signature":"WEAP","editorId":"NordHeroGreatsword","name":"Nord Hero Greatsword"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"8C5","signature":"LVLI","editorId":"OWL_Weapon_DraugrNordHero_1H","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"DraugrNordHero","normalizedType":"1H","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"68C63","signature":"WEAP","editorId":"NordHeroWarAxe","name":"Nord Hero War Axe"}},    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"68C7B","signature":"WEAP","editorId":"NordHeroSword","name":"Nord Hero Sword"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"8C4","signature":"LVLI","editorId":"OWL_Weapon_Draugr_Bow","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Draugr","normalizedType":"Bow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"302CA","signature":"WEAP","editorId":"DraugrBow","name":"Ancient Nord Bow"}},    {"level":12,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"5D179","signature":"WEAP","editorId":"DraugrBowSupple","name":"Supple Ancient Nord Bow"}},    {"level":13,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"5D179","signature":"WEAP","editorId":"DraugrBowSupple","name":"Supple Ancient Nord Bow"}},    {"level":14,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"5D179","signature":"WEAP","editorId":"DraugrBowSupple","name":"Supple Ancient Nord Bow"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"8C3","signature":"LVLI","editorId":"OWL_Weapon_Draugr_2H","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Draugr","normalizedType":"2H","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"1CB64","signature":"WEAP","editorId":"DraugrBattleAxe","name":"Ancient Nord Battle Axe"}},    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"236A5","signature":"WEAP","editorId":"DraugrGreatsword","name":"Ancient Nord Greatsword"}},    {"level":12,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"5BF12","signature":"WEAP","editorId":"DraugrBattleAxeHoned","name":"Honed Ancient Nord Battle Axe"}},    {"level":12,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"5BF13","signature":"WEAP","editorId":"DraugrGreatswordHoned","name":"Honed Ancient Nord Greatsword"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"8C2","signature":"LVLI","editorId":"OWL_Weapon_Draugr_1H","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Draugr","normalizedType":"1H","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"2C66F","signature":"WEAP","editorId":"DraugrSword","name":"Ancient Nord Sword"}},    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"2C672","signature":"WEAP","editorId":"DraugrWarAxe","name":"Ancient Nord War Axe"}},    {"level":12,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"5BF14","signature":"WEAP","editorId":"DraugrSwordHoned","name":"Honed Ancient Nord Sword"}},    {"level":12,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"5BF15","signature":"WEAP","editorId":"DraugrWarAxeHoned","name":"Honed Draugr War Axe"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"86C","signature":"LVLI","editorId":"OWL_Weapon_Stalhrim_Bow","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Stalhrim","normalizedType":"Bow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dragonborn.esm","localFormId":"26231","signature":"WEAP","editorId":"DLC2StalhrimBow","name":"Stalhrim Bow"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"86B","signature":"LVLI","editorId":"OWL_Weapon_Stalhrim_Warhammer","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Stalhrim","normalizedType":"Warhammer","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dragonborn.esm","localFormId":"1CDBA","signature":"WEAP","editorId":"DLC2StalhrimWarhammer","name":"Stalhrim Warhammer"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"86A","signature":"LVLI","editorId":"OWL_Weapon_Stalhrim_BattleAxe","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Stalhrim","normalizedType":"BattleAxe","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dragonborn.esm","localFormId":"1CDB4","signature":"WEAP","editorId":"DLC2StalhrimBattleaxe","name":"Stalhrim Battleaxe"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"869","signature":"LVLI","editorId":"OWL_Weapon_Stalhrim_GreatSword","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Stalhrim","normalizedType":"GreatSword","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dragonborn.esm","localFormId":"1CDB6","signature":"WEAP","editorId":"DLC2StalhrimGreatsword","name":"Stalhrim Greatsword"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"868","signature":"LVLI","editorId":"OWL_Weapon_Stalhrim_Mace","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Stalhrim","normalizedType":"Mace","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dragonborn.esm","localFormId":"1CDB7","signature":"WEAP","editorId":"DLC2StalhrimMace","name":"Stalhrim Mace"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"867","signature":"LVLI","editorId":"OWL_Weapon_Stalhrim_WarAxe","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Stalhrim","normalizedType":"WarAxe","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dragonborn.esm","localFormId":"1CDB9","signature":"WEAP","editorId":"DLC2StalhrimWarAxe","name":"Stalhrim War Axe"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"866","signature":"LVLI","editorId":"OWL_Weapon_Stalhrim_Sword","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Stalhrim","normalizedType":"Sword","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dragonborn.esm","localFormId":"1CDB8","signature":"WEAP","editorId":"DLC2StalhrimSword","name":"Stalhrim Sword"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"865","signature":"LVLI","editorId":"OWL_Weapon_Stalhrim_Dagger","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Stalhrim","normalizedType":"Dagger","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dragonborn.esm","localFormId":"1CDB5","signature":"WEAP","editorId":"DLC2StalhrimDagger","name":"Stalhrim Dagger"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"864","signature":"LVLI","editorId":"OWL_Weapon_Nordic_Bow","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Nordic","normalizedType":"Bow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dragonborn.esm","localFormId":"26232","signature":"WEAP","editorId":"DLC2NordicBow","name":"Nordic Bow"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"863","signature":"LVLI","editorId":"OWL_Weapon_Nordic_Warhammer","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Nordic","normalizedType":"Warhammer","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dragonborn.esm","localFormId":"1CDB3","signature":"WEAP","editorId":"DLC2NordicWarhammer","name":"Nordic Warhammer"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"862","signature":"LVLI","editorId":"OWL_Weapon_Nordic_BattleAxe","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Nordic","normalizedType":"BattleAxe","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dragonborn.esm","localFormId":"1CDAD","signature":"WEAP","editorId":"DLC2NordicBattleaxe","name":"Nordic Battleaxe"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"861","signature":"LVLI","editorId":"OWL_Weapon_Nordic_GreatSword","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Nordic","normalizedType":"GreatSword","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dragonborn.esm","localFormId":"1CDAF","signature":"WEAP","editorId":"DLC2NordicGreatsword","name":"Nordic Greatsword"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"860","signature":"LVLI","editorId":"OWL_Weapon_Nordic_Mace","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Nordic","normalizedType":"Mace","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dragonborn.esm","localFormId":"1CDB0","signature":"WEAP","editorId":"DLC2NordicMace","name":"Nordic Mace"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"85F","signature":"LVLI","editorId":"OWL_Weapon_Nordic_WarAxe","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Nordic","normalizedType":"WarAxe","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dragonborn.esm","localFormId":"1CDB2","signature":"WEAP","editorId":"DLC2NordicWarAxe","name":"Nordic War Axe"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"85E","signature":"LVLI","editorId":"OWL_Weapon_Nordic_Sword","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Nordic","normalizedType":"Sword","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dragonborn.esm","localFormId":"1CDB1","signature":"WEAP","editorId":"DLC2NordicSword","name":"Nordic Sword"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"85D","signature":"LVLI","editorId":"OWL_Weapon_Nordic_Dagger","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Nordic","normalizedType":"Dagger","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dragonborn.esm","localFormId":"1CDAE","signature":"WEAP","editorId":"DLC2NordicDagger","name":"Nordic Dagger"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"85C","signature":"LVLI","editorId":"OWL_Weapon_Dragonbone_Bow","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Dragonbone","normalizedType":"Bow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dawnguard.esm","localFormId":"176F1","signature":"WEAP","editorId":"DLC1DragonboneBow","name":"Dragonbone Bow"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"85B","signature":"LVLI","editorId":"OWL_Weapon_Dragonbone_Warhammer","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Dragonbone","normalizedType":"Warhammer","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dawnguard.esm","localFormId":"14FD0","signature":"WEAP","editorId":"DLC1DragonboneWarhammer","name":"Dragonbone Warhammer"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"85A","signature":"LVLI","editorId":"OWL_Weapon_Dragonbone_BattleAxe","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Dragonbone","normalizedType":"BattleAxe","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dawnguard.esm","localFormId":"14FC3","signature":"WEAP","editorId":"DLC1DragonboneBattleaxe","name":"Dragonbone Battleaxe"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"859","signature":"LVLI","editorId":"OWL_Weapon_Dragonbone_GreatSword","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Dragonbone","normalizedType":"GreatSword","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dawnguard.esm","localFormId":"14FCC","signature":"WEAP","editorId":"DLC1DragonboneGreatsword","name":"Dragonbone Greatsword"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"858","signature":"LVLI","editorId":"OWL_Weapon_Dragonbone_Mace","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Dragonbone","normalizedType":"Mace","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dawnguard.esm","localFormId":"14FCD","signature":"WEAP","editorId":"DLC1DragonboneMace","name":"Dragonbone Mace"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"857","signature":"LVLI","editorId":"OWL_Weapon_Dragonbone_WarAxe","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Dragonbone","normalizedType":"WarAxe","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dawnguard.esm","localFormId":"14FCF","signature":"WEAP","editorId":"DLC1DragonboneWarAxe","name":"Dragonbone War Axe"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"856","signature":"LVLI","editorId":"OWL_Weapon_Dragonbone_Sword","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Dragonbone","normalizedType":"Sword","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dawnguard.esm","localFormId":"14FCE","signature":"WEAP","editorId":"DLC1DragonboneSword","name":"Dragonbone Sword"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"855","signature":"LVLI","editorId":"OWL_Weapon_Dragonbone_Dagger","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Dragonbone","normalizedType":"Dagger","entries":[    {"level":1,"count":1,"reference":{"plugin":"Dawnguard.esm","localFormId":"14FCB","signature":"WEAP","editorId":"DLC1DragonboneDagger","name":"Dragonbone Dagger"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"854","signature":"LVLI","editorId":"OWL_Weapon_Daedric_Bow","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Daedric","normalizedType":"Bow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139B5","signature":"WEAP","editorId":"DaedricBow","name":"Daedric Bow"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"853","signature":"LVLI","editorId":"OWL_Weapon_Daedric_Warhammer","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Daedric","normalizedType":"Warhammer","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139BA","signature":"WEAP","editorId":"DaedricWarhammer","name":"Daedric Warhammer"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"852","signature":"LVLI","editorId":"OWL_Weapon_Daedric_BattleAxe","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Daedric","normalizedType":"BattleAxe","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139B4","signature":"WEAP","editorId":"DaedricBattleaxe","name":"Daedric Battleaxe"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"851","signature":"LVLI","editorId":"OWL_Weapon_Daedric_GreatSword","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Daedric","normalizedType":"GreatSword","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139B7","signature":"WEAP","editorId":"DaedricGreatsword","name":"Daedric Greatsword"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"850","signature":"LVLI","editorId":"OWL_Weapon_Daedric_Mace","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Daedric","normalizedType":"Mace","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139B8","signature":"WEAP","editorId":"DaedricMace","name":"Daedric Mace"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"84F","signature":"LVLI","editorId":"OWL_Weapon_Daedric_WarAxe","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Daedric","normalizedType":"WarAxe","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139B3","signature":"WEAP","editorId":"DaedricWarAxe","name":"Daedric War Axe"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"84E","signature":"LVLI","editorId":"OWL_Weapon_Daedric_Sword","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Daedric","normalizedType":"Sword","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139B9","signature":"WEAP","editorId":"DaedricSword","name":"Daedric Sword"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"84D","signature":"LVLI","editorId":"OWL_Weapon_Daedric_Dagger","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Daedric","normalizedType":"Dagger","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139B6","signature":"WEAP","editorId":"DaedricDagger","name":"Daedric Dagger"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"84C","signature":"LVLI","editorId":"OWL_Weapon_Ebony_Bow","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Ebony","normalizedType":"Bow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139AD","signature":"WEAP","editorId":"EbonyBow","name":"Ebony Bow"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"84B","signature":"LVLI","editorId":"OWL_Weapon_Ebony_Warhammer","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Ebony","normalizedType":"Warhammer","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139B2","signature":"WEAP","editorId":"EbonyWarhammer","name":"Ebony Warhammer"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"84A","signature":"LVLI","editorId":"OWL_Weapon_Ebony_BattleAxe","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Ebony","normalizedType":"BattleAxe","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139AC","signature":"WEAP","editorId":"EbonyBattleaxe","name":"Ebony Battleaxe"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"849","signature":"LVLI","editorId":"OWL_Weapon_Ebony_GreatSword","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Ebony","normalizedType":"GreatSword","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139AF","signature":"WEAP","editorId":"EbonyGreatsword","name":"Ebony Greatsword"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"848","signature":"LVLI","editorId":"OWL_Weapon_Ebony_Mace","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Ebony","normalizedType":"Mace","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139B0","signature":"WEAP","editorId":"EbonyMace","name":"Ebony Mace"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"847","signature":"LVLI","editorId":"OWL_Weapon_Ebony_WarAxe","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Ebony","normalizedType":"WarAxe","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139AB","signature":"WEAP","editorId":"EbonyWarAxe","name":"Ebony War Axe"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"846","signature":"LVLI","editorId":"OWL_Weapon_Ebony_Sword","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Ebony","normalizedType":"Sword","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139B1","signature":"WEAP","editorId":"EbonySword","name":"Ebony Sword"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"845","signature":"LVLI","editorId":"OWL_Weapon_Ebony_Dagger","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Ebony","normalizedType":"Dagger","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139AE","signature":"WEAP","editorId":"EbonyDagger","name":"Ebony Dagger"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"844","signature":"LVLI","editorId":"OWL_Weapon_Glass_Bow","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Glass","normalizedType":"Bow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139A5","signature":"WEAP","editorId":"GlassBow","name":"Glass Bow"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"843","signature":"LVLI","editorId":"OWL_Weapon_Glass_Warhammer","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Glass","normalizedType":"Warhammer","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139AA","signature":"WEAP","editorId":"GlassWarhammer","name":"Glass Warhammer"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"842","signature":"LVLI","editorId":"OWL_Weapon_Glass_BattleAxe","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Glass","normalizedType":"BattleAxe","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139A4","signature":"WEAP","editorId":"GlassBattleaxe","name":"Glass Battleaxe"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"841","signature":"LVLI","editorId":"OWL_Weapon_Glass_GreatSword","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Glass","normalizedType":"GreatSword","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139A7","signature":"WEAP","editorId":"GlassGreatsword","name":"Glass Greatsword"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"840","signature":"LVLI","editorId":"OWL_Weapon_Glass_Mace","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Glass","normalizedType":"Mace","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139A8","signature":"WEAP","editorId":"GlassMace","name":"Glass Mace"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"83F","signature":"LVLI","editorId":"OWL_Weapon_Glass_WarAxe","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Glass","normalizedType":"WarAxe","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139A3","signature":"WEAP","editorId":"GlassWarAxe","name":"Glass War Axe"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"83E","signature":"LVLI","editorId":"OWL_Weapon_Glass_Sword","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Glass","normalizedType":"Sword","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139A9","signature":"WEAP","editorId":"GlassSword","name":"Glass Sword"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"83D","signature":"LVLI","editorId":"OWL_Weapon_Glass_Dagger","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Glass","normalizedType":"Dagger","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139A6","signature":"WEAP","editorId":"GlassDagger","name":"Glass Dagger"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"83C","signature":"LVLI","editorId":"OWL_Weapon_Orcish_Bow","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Orcish","normalizedType":"Bow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"1398D","signature":"WEAP","editorId":"OrcishBow","name":"Orcish Bow"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"83B","signature":"LVLI","editorId":"OWL_Weapon_Orcish_Warhammer","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Orcish","normalizedType":"Warhammer","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"13992","signature":"WEAP","editorId":"OrcishWarhammer","name":"Orcish Warhammer"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"83A","signature":"LVLI","editorId":"OWL_Weapon_Orcish_BattleAxe","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Orcish","normalizedType":"BattleAxe","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"1398C","signature":"WEAP","editorId":"OrcishBattleaxe","name":"Orcish Battleaxe"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"839","signature":"LVLI","editorId":"OWL_Weapon_Orcish_GreatSword","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Orcish","normalizedType":"GreatSword","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"1398F","signature":"WEAP","editorId":"OrcishGreatsword","name":"Orcish Greatsword"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"838","signature":"LVLI","editorId":"OWL_Weapon_Orcish_Mace","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Orcish","normalizedType":"Mace","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"13990","signature":"WEAP","editorId":"OrcishMace","name":"Orcish Mace"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"837","signature":"LVLI","editorId":"OWL_Weapon_Orcish_WarAxe","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Orcish","normalizedType":"WarAxe","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"1398B","signature":"WEAP","editorId":"OrcishWarAxe","name":"Orcish War Axe"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"836","signature":"LVLI","editorId":"OWL_Weapon_Orcish_Sword","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Orcish","normalizedType":"Sword","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"13991","signature":"WEAP","editorId":"OrcishSword","name":"Orcish Sword"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"835","signature":"LVLI","editorId":"OWL_Weapon_Orcish_Dagger","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Orcish","normalizedType":"Dagger","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"1398E","signature":"WEAP","editorId":"OrcishDagger","name":"Orcish Dagger"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"834","signature":"LVLI","editorId":"OWL_Weapon_Elven_Bow","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Elven","normalizedType":"Bow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"1399D","signature":"WEAP","editorId":"ElvenBow","name":"Elven Bow"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"833","signature":"LVLI","editorId":"OWL_Weapon_Elven_Warhammer","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Elven","normalizedType":"Warhammer","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139A2","signature":"WEAP","editorId":"ElvenWarhammer","name":"Elven Warhammer"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"832","signature":"LVLI","editorId":"OWL_Weapon_Elven_BattleAxe","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Elven","normalizedType":"BattleAxe","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"1399C","signature":"WEAP","editorId":"ElvenBattleaxe","name":"Elven Battleaxe"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"831","signature":"LVLI","editorId":"OWL_Weapon_Elven_GreatSword","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Elven","normalizedType":"GreatSword","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"1399F","signature":"WEAP","editorId":"ElvenGreatsword","name":"Elven Greatsword"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"830","signature":"LVLI","editorId":"OWL_Weapon_Elven_Mace","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Elven","normalizedType":"Mace","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139A0","signature":"WEAP","editorId":"ElvenMace","name":"Elven Mace"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"82F","signature":"LVLI","editorId":"OWL_Weapon_Elven_WarAxe","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Elven","normalizedType":"WarAxe","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"1399B","signature":"WEAP","editorId":"ElvenWarAxe","name":"Elven War Axe"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"82E","signature":"LVLI","editorId":"OWL_Weapon_Elven_Sword","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Elven","normalizedType":"Sword","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"139A1","signature":"WEAP","editorId":"ElvenSword","name":"Elven Sword"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"82D","signature":"LVLI","editorId":"OWL_Weapon_Elven_Dagger","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Elven","normalizedType":"Dagger","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"1399E","signature":"WEAP","editorId":"ElvenDagger","name":"Elven Dagger"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"82C","signature":"LVLI","editorId":"OWL_Weapon_Dwarven_Bow","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Dwarven","normalizedType":"Bow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"13995","signature":"WEAP","editorId":"DwarvenBow","name":"Dwarven Bow"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"82B","signature":"LVLI","editorId":"OWL_Weapon_Dwarven_Warhammer","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Dwarven","normalizedType":"Warhammer","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"1399A","signature":"WEAP","editorId":"DwarvenWarhammer","name":"Dwarven Warhammer"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"82A","signature":"LVLI","editorId":"OWL_Weapon_Dwarven_BattleAxe","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Dwarven","normalizedType":"BattleAxe","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"13994","signature":"WEAP","editorId":"DwarvenBattleaxe","name":"Dwarven Battleaxe"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"829","signature":"LVLI","editorId":"OWL_Weapon_Dwarven_GreatSword","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Dwarven","normalizedType":"GreatSword","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"13997","signature":"WEAP","editorId":"DwarvenGreatsword","name":"Dwarven Greatsword"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"828","signature":"LVLI","editorId":"OWL_Weapon_Dwarven_Mace","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Dwarven","normalizedType":"Mace","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"13998","signature":"WEAP","editorId":"DwarvenMace","name":"Dwarven Mace"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"827","signature":"LVLI","editorId":"OWL_Weapon_Dwarven_WarAxe","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Dwarven","normalizedType":"WarAxe","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"13993","signature":"WEAP","editorId":"DwarvenWarAxe","name":"Dwarven War Axe"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"826","signature":"LVLI","editorId":"OWL_Weapon_Dwarven_Sword","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Dwarven","normalizedType":"Sword","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"13999","signature":"WEAP","editorId":"DwarvenSword","name":"Dwarven Sword"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"825","signature":"LVLI","editorId":"OWL_Weapon_Dwarven_Dagger","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Dwarven","normalizedType":"Dagger","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"13996","signature":"WEAP","editorId":"DwarvenDagger","name":"Dwarven Dagger"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"824","signature":"LVLI","editorId":"OWL_Weapon_Steel_Bow","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Steel","normalizedType":"Bow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"13841","signature":"WEAP","editorId":"ImperialBow","name":"Imperial Bow"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"823","signature":"LVLI","editorId":"OWL_Weapon_Steel_Warhammer","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Steel","normalizedType":"Warhammer","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"1398A","signature":"WEAP","editorId":"SteelWarhammer","name":"Steel Warhammer"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"822","signature":"LVLI","editorId":"OWL_Weapon_Steel_BattleAxe","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Steel","normalizedType":"BattleAxe","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"13984","signature":"WEAP","editorId":"SteelBattleaxe","name":"Steel Battleaxe"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"821","signature":"LVLI","editorId":"OWL_Weapon_Steel_GreatSword","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Steel","normalizedType":"GreatSword","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"13987","signature":"WEAP","editorId":"SteelGreatsword","name":"Steel Greatsword"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"820","signature":"LVLI","editorId":"OWL_Weapon_Steel_Mace","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Steel","normalizedType":"Mace","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"13988","signature":"WEAP","editorId":"SteelMace","name":"Steel Mace"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"81F","signature":"LVLI","editorId":"OWL_Weapon_Steel_WarAxe","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Steel","normalizedType":"WarAxe","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"13983","signature":"WEAP","editorId":"SteelWarAxe","name":"Steel War Axe"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"81E","signature":"LVLI","editorId":"OWL_Weapon_Steel_Sword","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Steel","normalizedType":"Sword","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"13989","signature":"WEAP","editorId":"SteelSword","name":"Steel Sword"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"81D","signature":"LVLI","editorId":"OWL_Weapon_Steel_Dagger","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Steel","normalizedType":"Dagger","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"13986","signature":"WEAP","editorId":"SteelDagger","name":"Steel Dagger"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"80A","signature":"LVLI","editorId":"OWL_Weapon_Iron_Bow","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Iron","normalizedType":"Bow","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"13985","signature":"WEAP","editorId":"HuntingBow","name":"Hunting Bow"}},    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"3B562","signature":"WEAP","editorId":"LongBow","name":"Long Bow"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"809","signature":"LVLI","editorId":"OWL_Weapon_Iron_Warhammer","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Iron","normalizedType":"Warhammer","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"13981","signature":"WEAP","editorId":"IronWarhammer","name":"Iron Warhammer"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"808","signature":"LVLI","editorId":"OWL_Weapon_Iron_BattleAxe","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Iron","normalizedType":"BattleAxe","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"13980","signature":"WEAP","editorId":"IronBattleaxe","name":"Iron Battleaxe"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"807","signature":"LVLI","editorId":"OWL_Weapon_Iron_GreatSword","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Iron","normalizedType":"GreatSword","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"1359D","signature":"WEAP","editorId":"IronGreatsword","name":"Iron Greatsword"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"806","signature":"LVLI","editorId":"OWL_Weapon_Iron_Mace","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Iron","normalizedType":"Mace","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"13982","signature":"WEAP","editorId":"IronMace","name":"Iron Mace"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"805","signature":"LVLI","editorId":"OWL_Weapon_Iron_WarAxe","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Iron","normalizedType":"WarAxe","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"13790","signature":"WEAP","editorId":"IronWarAxe","name":"Iron War Axe"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"804","signature":"LVLI","editorId":"OWL_Weapon_Iron_Sword","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Iron","normalizedType":"Sword","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"12EB7","signature":"WEAP","editorId":"IronSword","name":"Iron Sword"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"803","signature":"LVLI","editorId":"OWL_Weapon_Iron_Dagger","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Iron","normalizedType":"Dagger","entries":[    {"level":1,"count":1,"reference":{"plugin":"Skyrim.esm","localFormId":"1397E","signature":"WEAP","editorId":"IronDagger","name":"Iron Dagger"}}]}
+,
+  {"plugin":"Open World Loot.esp","localFormId":"800","signature":"LVLI","editorId":"OWL_Weapon_Orcish_All","name":null,"chanceNone":0,"flagsRaw":3,"normalizedMaterial":"Orcish","normalizedType":"All","entries":[    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"835","signature":"LVLI","editorId":"OWL_Weapon_Orcish_Dagger","name":null}},    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"836","signature":"LVLI","editorId":"OWL_Weapon_Orcish_Sword","name":null}},    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"837","signature":"LVLI","editorId":"OWL_Weapon_Orcish_WarAxe","name":null}},    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"838","signature":"LVLI","editorId":"OWL_Weapon_Orcish_Mace","name":null}},    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"839","signature":"LVLI","editorId":"OWL_Weapon_Orcish_GreatSword","name":null}},    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"83A","signature":"LVLI","editorId":"OWL_Weapon_Orcish_BattleAxe","name":null}},    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"83B","signature":"LVLI","editorId":"OWL_Weapon_Orcish_Warhammer","name":null}},    {"level":1,"count":1,"reference":{"plugin":"Open World Loot.esp","localFormId":"A19","signature":"LVLI","editorId":"OWL_Weapon_Orcish_RangeAll","name":null}}]}
+  ]
+}

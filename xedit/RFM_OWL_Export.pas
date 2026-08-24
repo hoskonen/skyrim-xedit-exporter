@@ -1,9 +1,9 @@
 {
-  OWL Integration JSON Exporter v2
+  OWL Integration JSON Exporter v3
 
-  Read-only xEdit script for exporting WEAP and LVLI records from selected
-  plugins, groups, or records. This version intentionally does not export COBJ
-  data and does not create patch records.
+  Read-only xEdit script for exporting WEAP, LVLI, and COBJ records from
+  selected plugins, groups, or records. This script does not create patch
+  records.
 }
 
 unit UserScript;
@@ -12,9 +12,11 @@ var
   Output: TStringList;
   WeaponsOutput: TStringList;
   LeveledListsOutput: TStringList;
+  ConstructibleObjectsOutput: TStringList;
   SeenRecords: TStringList;
   WeaponCount: Integer;
   LeveledListCount: Integer;
+  ConstructibleObjectCount: Integer;
   FirstPluginName: String;
 
 function JsonEscape(const s: String): String;
@@ -281,6 +283,132 @@ begin
   Inc(LeveledListCount);
 end;
 
+function ConstructibleObjectIngredientJson(const ingredient: IInterface): String;
+var
+  referencedRecord: IInterface;
+begin
+  referencedRecord := LinksTo(ElementByPath(ingredient, 'CNTO\Item'));
+
+  Result :=
+    '    {' +
+    '"count":' + JsonNumberOrNull(GetElementEditValues(ingredient, 'CNTO\Count')) + ',' +
+    '"reference":' + RefJson(referencedRecord) +
+    '}';
+end;
+
+function ConstructibleObjectIngredientsJson(const constructibleObject: IInterface): String;
+var
+  items, ingredient: IInterface;
+  i, ingredientCount: Integer;
+begin
+  Result := '[';
+  ingredientCount := 0;
+
+  items := ElementByPath(constructibleObject, 'Items');
+  if not Assigned(items) then begin
+    Result := Result + ']';
+    Exit;
+  end;
+
+  for i := 0 to ElementCount(items) - 1 do begin
+    ingredient := ElementByIndex(items, i);
+    if ingredientCount > 0 then
+      Result := Result + ',';
+
+    Result := Result + ConstructibleObjectIngredientJson(ingredient);
+    Inc(ingredientCount);
+  end;
+
+  Result := Result + ']';
+end;
+
+function ConditionParameterReferenceJson(const condition: IInterface; const path: String): String;
+var
+  parameterElement, referencedRecord: IInterface;
+begin
+  parameterElement := ElementByPath(condition, path);
+  if not Assigned(parameterElement) then begin
+    Result := 'null';
+    Exit;
+  end;
+
+  referencedRecord := LinksTo(parameterElement);
+  Result := RefJson(referencedRecord);
+end;
+
+function ConstructibleObjectConditionJson(const condition: IInterface): String;
+begin
+  Result :=
+    '    {' +
+    '"function":' + JsonStringOrNull(GetElementEditValues(condition, 'CTDA\Function')) + ',' +
+    '"comparisonValue":' + JsonNumberOrNull(GetElementEditValues(condition, 'CTDA\Comparison Value')) + ',' +
+    '"parameter1":' + JsonStringOrNull(GetElementEditValues(condition, 'CTDA\Parameter #1')) + ',' +
+    '"parameter1Reference":' + ConditionParameterReferenceJson(condition, 'CTDA\Parameter #1') + ',' +
+    '"parameter2":' + JsonStringOrNull(GetElementEditValues(condition, 'CTDA\Parameter #2')) + ',' +
+    '"parameter2Reference":' + ConditionParameterReferenceJson(condition, 'CTDA\Parameter #2') +
+    '}';
+end;
+
+function ConstructibleObjectConditionsJson(const constructibleObject: IInterface): String;
+var
+  conditions, condition: IInterface;
+  i, conditionCount: Integer;
+begin
+  Result := '[';
+  conditionCount := 0;
+
+  conditions := ElementByPath(constructibleObject, 'Conditions');
+  if not Assigned(conditions) then begin
+    Result := Result + ']';
+    Exit;
+  end;
+
+  for i := 0 to ElementCount(conditions) - 1 do begin
+    condition := ElementByIndex(conditions, i);
+    if conditionCount > 0 then
+      Result := Result + ',';
+
+    Result := Result + ConstructibleObjectConditionJson(condition);
+    Inc(conditionCount);
+  end;
+
+  Result := Result + ']';
+end;
+
+procedure ExportConstructibleObject(const constructibleObject: IInterface);
+var
+  key, pluginName, recordJson: String;
+begin
+  key := Signature(constructibleObject) + '|' + RecordKey(constructibleObject);
+  if SeenRecords.IndexOf(key) <> -1 then
+    Exit;
+
+  SeenRecords.Add(key);
+  pluginName := GetFileName(GetFile(constructibleObject));
+
+  if FirstPluginName = '' then
+    FirstPluginName := pluginName;
+
+  recordJson :=
+    '  {' +
+    '"plugin":' + JsonString(pluginName) + ',' +
+    '"localFormId":' + JsonString(LocalFormID(constructibleObject)) + ',' +
+    '"signature":' + JsonString(Signature(constructibleObject)) + ',' +
+    '"editorId":' + JsonStringOrNull(EditorID(constructibleObject)) + ',' +
+    '"createdObject":' + LinkedRefJson(constructibleObject, 'CNAM') + ',' +
+    '"createdCount":' + JsonNumberOrNull(GetElementEditValues(constructibleObject, 'NAM1')) + ',' +
+    '"workbenchKeyword":' + LinkedRefJson(constructibleObject, 'BNAM') + ',' +
+    '"ingredients":' + ConstructibleObjectIngredientsJson(constructibleObject) + ',' +
+    '"conditions":' + ConstructibleObjectConditionsJson(constructibleObject) +
+    '}';
+
+  if ConstructibleObjectCount > 0 then
+    ConstructibleObjectsOutput.Add(',');
+
+  ConstructibleObjectsOutput.Add(recordJson);
+  Inc(ConstructibleObjectCount);
+end;
+
 procedure ScanElement(const element: IInterface);
 var
   i: Integer;
@@ -299,6 +427,11 @@ begin
     Exit;
   end;
 
+  if Signature(element) = 'COBJ' then begin
+    ExportConstructibleObject(element);
+    Exit;
+  end;
+
   for i := 0 to ElementCount(element) - 1 do begin
     child := ElementByIndex(element, i);
     ScanElement(child);
@@ -310,16 +443,18 @@ begin
   Output := TStringList.Create;
   WeaponsOutput := TStringList.Create;
   LeveledListsOutput := TStringList.Create;
+  ConstructibleObjectsOutput := TStringList.Create;
   SeenRecords := TStringList.Create;
   SeenRecords.Sorted := True;
   SeenRecords.Duplicates := dupIgnore;
 
   WeaponCount := 0;
   LeveledListCount := 0;
+  ConstructibleObjectCount := 0;
   FirstPluginName := '';
 
-  AddMessage('OWL Integration JSON Exporter v2 initialized.');
-  AddMessage('This script is read-only and exports WEAP/LVLI records only.');
+  AddMessage('OWL Integration JSON Exporter v3 initialized.');
+  AddMessage('This script is read-only and exports WEAP/LVLI/COBJ records only.');
 
   Result := 0;
 end;
@@ -351,6 +486,9 @@ begin
   Output.Add('  ],');
   Output.Add('  "leveledLists":[');
   Output.AddStrings(LeveledListsOutput);
+  Output.Add('  ],');
+  Output.Add('  "constructibleObjects":[');
+  Output.AddStrings(ConstructibleObjectsOutput);
   Output.Add('  ]');
   Output.Add('}');
 
@@ -361,11 +499,13 @@ begin
 
   AddMessage('Exported WEAP records: ' + IntToStr(WeaponCount));
   AddMessage('Exported LVLI records: ' + IntToStr(LeveledListCount));
+  AddMessage('Exported COBJ records: ' + IntToStr(ConstructibleObjectCount));
   AddMessage('Wrote JSON: ' + outputPath);
 
   Output.Free;
   WeaponsOutput.Free;
   LeveledListsOutput.Free;
+  ConstructibleObjectsOutput.Free;
   SeenRecords.Free;
 
   Result := 0;
