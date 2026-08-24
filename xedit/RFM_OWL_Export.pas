@@ -1,17 +1,20 @@
 {
-  OWL WEAP JSON Exporter v1
+  OWL Integration JSON Exporter v2
 
-  Read-only xEdit script for exporting WEAP records from selected plugins,
-  groups, or records. This first version intentionally does not export LVLI
-  or COBJ data and does not create patch records.
+  Read-only xEdit script for exporting WEAP and LVLI records from selected
+  plugins, groups, or records. This version intentionally does not export COBJ
+  data and does not create patch records.
 }
 
 unit UserScript;
 
 var
   Output: TStringList;
+  WeaponsOutput: TStringList;
+  LeveledListsOutput: TStringList;
   SeenRecords: TStringList;
-  ExportCount: Integer;
+  WeaponCount: Integer;
+  LeveledListCount: Integer;
   FirstPluginName: String;
 
 function JsonEscape(const s: String): String;
@@ -60,6 +63,41 @@ begin
     Result := 'null'
   else
     Result := s;
+end;
+
+function JsonStringArrayFromCommaText(const s: String): String;
+var
+  remaining, item: String;
+  commaPos, itemCount: Integer;
+begin
+  Result := '[';
+  remaining := Trim(s);
+  itemCount := 0;
+
+  if (remaining = '') or (remaining = 'None') then begin
+    Result := Result + ']';
+    Exit;
+  end;
+
+  while remaining <> '' do begin
+    commaPos := Pos(',', remaining);
+    if commaPos > 0 then begin
+      item := Trim(Copy(remaining, 1, commaPos - 1));
+      remaining := Trim(Copy(remaining, commaPos + 1, Length(remaining)));
+    end else begin
+      item := Trim(remaining);
+      remaining := '';
+    end;
+
+    if item <> '' then begin
+      if itemCount > 0 then
+        Result := Result + ',';
+      Result := Result + JsonString(item);
+      Inc(itemCount);
+    end;
+  end;
+
+  Result := Result + ']';
 end;
 
 function SanitizeFileName(const s: String): String;
@@ -161,7 +199,7 @@ var
   key, weaponType, material, pluginName: String;
   recordJson: String;
 begin
-  key := RecordKey(weapon);
+  key := Signature(weapon) + '|' + RecordKey(weapon);
   if SeenRecords.IndexOf(key) <> -1 then
     Exit;
 
@@ -189,11 +227,84 @@ begin
     '"enchantmentAmount":' + JsonNumberOrNull(GetElementEditValues(weapon, 'EAMT')) +
     '}';
 
-  if ExportCount > 0 then
-    Output.Add(',');
+  if WeaponCount > 0 then
+    WeaponsOutput.Add(',');
 
-  Output.Add(recordJson);
-  Inc(ExportCount);
+  WeaponsOutput.Add(recordJson);
+  Inc(WeaponCount);
+end;
+
+function LeveledListEntryJson(const entry: IInterface): String;
+var
+  referencedRecord: IInterface;
+begin
+  referencedRecord := LinksTo(ElementByPath(entry, 'LVLO\Reference'));
+
+  Result :=
+    '    {' +
+    '"level":' + JsonNumberOrNull(GetElementEditValues(entry, 'LVLO\Level')) + ',' +
+    '"count":' + JsonNumberOrNull(GetElementEditValues(entry, 'LVLO\Count')) + ',' +
+    '"reference":' + RefJson(referencedRecord) +
+    '}';
+end;
+
+function LeveledListEntriesJson(const listRecord: IInterface): String;
+var
+  entries, entry: IInterface;
+  i, entryCount: Integer;
+begin
+  Result := '[';
+  entryCount := 0;
+
+  entries := ElementByPath(listRecord, 'Leveled List Entries');
+  if not Assigned(entries) then begin
+    Result := Result + ']';
+    Exit;
+  end;
+
+  for i := 0 to ElementCount(entries) - 1 do begin
+    entry := ElementByIndex(entries, i);
+    if entryCount > 0 then
+      Result := Result + ',';
+
+    Result := Result + LeveledListEntryJson(entry);
+    Inc(entryCount);
+  end;
+
+  Result := Result + ']';
+end;
+
+procedure ExportLeveledList(const listRecord: IInterface);
+var
+  key, pluginName, recordJson: String;
+begin
+  key := Signature(listRecord) + '|' + RecordKey(listRecord);
+  if SeenRecords.IndexOf(key) <> -1 then
+    Exit;
+
+  SeenRecords.Add(key);
+  pluginName := GetFileName(GetFile(listRecord));
+
+  if FirstPluginName = '' then
+    FirstPluginName := pluginName;
+
+  recordJson :=
+    '  {' +
+    '"plugin":' + JsonString(pluginName) + ',' +
+    '"localFormId":' + JsonString(LocalFormID(listRecord)) + ',' +
+    '"signature":' + JsonString(Signature(listRecord)) + ',' +
+    '"editorId":' + JsonStringOrNull(EditorID(listRecord)) + ',' +
+    '"name":' + JsonStringOrNull(GetElementEditValues(listRecord, 'FULL')) + ',' +
+    '"chanceNone":' + JsonNumberOrNull(GetElementEditValues(listRecord, 'LVLD')) + ',' +
+    '"flags":' + JsonStringArrayFromCommaText(GetElementEditValues(listRecord, 'LVLF')) + ',' +
+    '"entries":' + LeveledListEntriesJson(listRecord) +
+    '}';
+
+  if LeveledListCount > 0 then
+    LeveledListsOutput.Add(',');
+
+  LeveledListsOutput.Add(recordJson);
+  Inc(LeveledListCount);
 end;
 
 procedure ScanElement(const element: IInterface);
@@ -209,6 +320,11 @@ begin
     Exit;
   end;
 
+  if Signature(element) = 'LVLI' then begin
+    ExportLeveledList(element);
+    Exit;
+  end;
+
   for i := 0 to ElementCount(element) - 1 do begin
     child := ElementByIndex(element, i);
     ScanElement(child);
@@ -218,17 +334,18 @@ end;
 function Initialize: Integer;
 begin
   Output := TStringList.Create;
+  WeaponsOutput := TStringList.Create;
+  LeveledListsOutput := TStringList.Create;
   SeenRecords := TStringList.Create;
   SeenRecords.Sorted := True;
   SeenRecords.Duplicates := dupIgnore;
 
-  ExportCount := 0;
+  WeaponCount := 0;
+  LeveledListCount := 0;
   FirstPluginName := '';
 
-  Output.Add('[');
-
-  AddMessage('OWL WEAP JSON Exporter v1 initialized.');
-  AddMessage('This script is read-only and exports WEAP records only.');
+  AddMessage('OWL Integration JSON Exporter v2 initialized.');
+  AddMessage('This script is read-only and exports WEAP/LVLI records only.');
 
   Result := 0;
 end;
@@ -241,25 +358,40 @@ end;
 
 function Finalize: Integer;
 var
-  outputPath, outputName, baseName: String;
+  outputPath, outputName, baseName, pluginJson: String;
 begin
-  Output.Add('');
-  Output.Add(']');
-
   if FirstPluginName = '' then
     baseName := 'Selected'
   else
     baseName := ChangeFileExt(FirstPluginName, '');
 
-  outputName := 'OWL_WEAP_Export_' + SanitizeFileName(baseName) + '.json';
+  if FirstPluginName = '' then
+    pluginJson := 'null'
+  else
+    pluginJson := JsonString(FirstPluginName);
+
+  Output.Add('{');
+  Output.Add('  "plugin":' + pluginJson + ',');
+  Output.Add('  "weapons":[');
+  Output.AddStrings(WeaponsOutput);
+  Output.Add('  ],');
+  Output.Add('  "leveledLists":[');
+  Output.AddStrings(LeveledListsOutput);
+  Output.Add('  ]');
+  Output.Add('}');
+
+  outputName := 'OWL_Export_' + SanitizeFileName(baseName) + '.json';
   outputPath := ProgramPath + 'Edit Scripts\' + outputName;
 
   Output.SaveToFile(outputPath);
 
-  AddMessage('Exported WEAP records: ' + IntToStr(ExportCount));
+  AddMessage('Exported WEAP records: ' + IntToStr(WeaponCount));
+  AddMessage('Exported LVLI records: ' + IntToStr(LeveledListCount));
   AddMessage('Wrote JSON: ' + outputPath);
 
   Output.Free;
+  WeaponsOutput.Free;
+  LeveledListsOutput.Free;
   SeenRecords.Free;
 
   Result := 0;
